@@ -4,7 +4,7 @@
 # ============================================================
 #
 #  Name            : Muhammad Asad
-#  GitHub username : (write your GitHub username here)
+#  GitHub username : Muhammadasad43
 #  Date            : 6 December 2026
 #
 #  DEADLINE: Friday, 11 December 2026, 9:00 PM (PKT)
