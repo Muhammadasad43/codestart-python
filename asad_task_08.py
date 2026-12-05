@@ -115,7 +115,17 @@ t2_readme_title = "# CodeStart Python Foundations"
 # (paste it between the triple quotes after you have made your commits)
 
 t3_git_log = """
-
+89c51ec Update README after clone test
+86c99bd Add task 08
+4a70322 Add gitignore
+ce70543 Add README
+4445e46 Add Week 3 tasks (05 and 06)
+d2a284a Update date in asad_task_04.py
+83e312d Update date in asad_task_03.py
+77833b2 Update GitHub username in asad_task_04.py
+d78aacb Update GitHub username in asad_task_03.py
+015ff8f Add files via upload
+b845ffe Add files via upload
 """
 
 
