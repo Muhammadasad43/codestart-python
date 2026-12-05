@@ -15,5 +15,5 @@ I am Muhammad Asad, a student in the BioSkillz CodeStart Python Foundations cour
 
 ## Link
 
-- BioSkillz CodeStart: https://codestart.bioskillzacademy.com/dashboard
+- BioSkillz CodeStart: https://codestart.bioskillzacademy.com
 Clone test works.
